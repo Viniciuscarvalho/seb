@@ -16,7 +16,7 @@ This project is a CLI developer tool. The best launch path is developer-first: G
 - [x] Automated tests.
 - [ ] Tagged GitHub release.
 - [ ] Release binary build workflow.
-- [ ] Homebrew formula.
+- [x] Homebrew formula.
 
 ## Recommended Launch Sequence
 
@@ -24,7 +24,7 @@ This project is a CLI developer tool. The best launch path is developer-first: G
 2. Create a `v0.1.0` tag after validating the first public commit.
 3. Add a GitHub Actions workflow for `swift test` on pull requests.
 4. Add release automation for macOS binaries.
-5. Add a Homebrew formula after a tagged release exists.
+5. Publish Homebrew formula updates through `Viniciuscarvalho/homebrew-tap`.
 6. Announce to Swift and developer-tool communities with a short demo focused on `seb init --dry-run` and safe adapter merging.
 
 ## Positioning

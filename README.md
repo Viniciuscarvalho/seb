@@ -38,6 +38,25 @@ It creates a project-local `.engineering/` directory with editable skeletons for
 
 ## Installation
 
+### Homebrew
+
+```bash
+brew tap viniciuscarvalho/tap
+brew install seb
+```
+
+Or install directly from the tap:
+
+```bash
+brew install viniciuscarvalho/tap/seb
+```
+
+Verify the installation:
+
+```bash
+seb version
+```
+
 ### Local Development
 
 ```bash
@@ -53,7 +72,7 @@ swift build -c release
 .build/release/seb version
 ```
 
-Homebrew packaging is planned for a later release. The package already exposes a SwiftPM executable product named `seb`.
+The package exposes a SwiftPM executable product named `seb`, which is what the Homebrew formula builds.
 
 ## Quick Start
 
@@ -197,7 +216,7 @@ The current test suite covers:
 
 ## Roadmap
 
-- Homebrew formula and release automation.
+- Release automation for tagged builds.
 - A future explicit `--global` mode for users who want runtime configuration changes.
 - More stack overlays.
 - Richer `doctor` checks for drift, missing files, and adapter health.
