@@ -14,7 +14,7 @@ This project is a CLI developer tool. The best launch path is developer-first: G
 - [x] Security policy.
 - [x] Changelog.
 - [x] Automated tests.
-- [ ] Tagged GitHub release.
+- [x] Tagged GitHub release.
 - [ ] Release binary build workflow.
 - [x] Homebrew formula.
 
